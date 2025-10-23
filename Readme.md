@@ -17,9 +17,8 @@ It provides a real-time, filterable, and sortable view of your system's network 
     - [In-App Help Panel](#in-app-help-panel)
   - [Help Panel \& Ping Utility](#help-panel--ping-utility)
   - [Installation](#installation)
-- [Clone the repository](#clone-the-repository)
-- [Tidy dependencies](#tidy-dependencies)
-- [Build the binary (using Makefile)](#build-the-binary-using-makefile)
+    - [Option 1: Build from Source](#option-1-build-from-source)
+    - [Option 2: Using Nix](#option-2-using-nix)
 
 ---
 
@@ -32,7 +31,6 @@ The main view provides a **two-pane layout**:
 
 This allows you to monitor and analyze network activity efficiently.
 
----
 
 ## Features
 
