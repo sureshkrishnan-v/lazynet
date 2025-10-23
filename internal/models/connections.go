@@ -9,7 +9,7 @@ import (
 	"github.com/shirou/gopsutil/v3/process"
 )
 
-// Connection represents a single network connection with basic process info.
+// Connection represents a single network connection with basic process info
 type Connection struct {
 	Fd          uint32
 	Family      string
